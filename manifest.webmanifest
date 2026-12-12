@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Ômega Survival",
+  "short_name": "Ômega",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#17251f",
+  "theme_color": "#17251f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
